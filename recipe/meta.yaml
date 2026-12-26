@@ -3,7 +3,7 @@
 
 package:
   name: r-dartr.data
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1e1aac256850489fe9f512f0e357f6f9452f49d038daee123ced780bdc17d8ad
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
